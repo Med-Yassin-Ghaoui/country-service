@@ -113,16 +113,7 @@ kubectl get pods
 kubectl get svc
 ```
  
-## 📸 Pipeline in action
- 
-<!-- Replace with your real screenshots, they make the biggest difference for recruiters -->
-| Jenkins pipeline run | SonarQube report |
-|---|---|
-| ![Jenkins](docs/jenkins.png) | ![SonarQube](docs/sonarqube.png) |
- 
-| Kubernetes pods | Grafana dashboard |
-|---|---|
-| ![K8s](docs/k8s.png) | ![Grafana](docs/grafana.png) |
+
  
 ## 🧠 What I learned
  
