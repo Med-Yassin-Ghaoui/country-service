@@ -128,5 +128,7 @@ kubectl get svc
 ## 👤 Author
  
 **Mohamed Yassin Ghaoui**: Computer Engineering student at ENSI, Tunisia
-🔗 [GitHub](https://github.com/Med-Yassin-Ghaoui) · 💼 [LinkedIn]([https://www.linkedin.com/in/YOUR-PROFILE](https://www.linkedin.com/in/mohamed-yassin-ghaoui/))
+🔗 [GitHub](https://github.com/Med-Yassin-Ghaoui) · 💼 [LinkedIn]([https://www.linkedin.com/in/mohamed-yassin-ghaoui/])
+
+
  
